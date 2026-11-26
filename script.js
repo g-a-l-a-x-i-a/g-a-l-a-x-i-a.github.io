@@ -1254,6 +1254,12 @@ const tracks = [
       "https://soundcloud.com/alyssa-proffitt-843724748/washing-skin"
     ],
     label: "alyssagrace - Washing Skin"
+  },
+  {
+    urls: [
+      "https://soundcloud.com/nessa-ray-743891950/always-forever-cults"
+    ],
+    label: "Cults - Always Forever"
   }
 ];
 
