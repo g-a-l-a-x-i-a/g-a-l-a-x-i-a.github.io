@@ -1247,7 +1247,8 @@ const tracks = [
       "https://soundcloud.com/alicia-garcia-reyes/suki-waterhouse-good-looking",
       "https://soundcloud.com/subpop/suki-waterhouse-good-looking-stripped"
     ],
-    label: "Suki Waterhouse - Good Looking"
+    label: "Suki Waterhouse - Good Looking",
+    volume: 30
   },
   {
     urls: [
@@ -1259,7 +1260,8 @@ const tracks = [
     urls: [
       "https://soundcloud.com/zloj-gnom/cults-always-forever-speed-up"
     ],
-    label: "Cults - Always Forever"
+    label: "Cults - Always Forever",
+    volume: 25
   }
 ];
 
@@ -1300,7 +1302,8 @@ function currentTrackUrl() {
 
 function applyVolume() {
   if (scWidget) {
-    scWidget.setVolume(DEFAULT_VOLUME);
+    const volume = playlist[trackIndex]?.volume ?? DEFAULT_VOLUME;
+    scWidget.setVolume(volume);
   }
 }
 
