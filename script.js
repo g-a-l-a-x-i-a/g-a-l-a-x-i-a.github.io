@@ -1257,7 +1257,7 @@ const tracks = [
   },
   {
     urls: [
-      "https://soundcloud.com/nessa-ray-743891950/always-forever-cults"
+      "https://soundcloud.com/zloj-gnom/cults-always-forever-speed-up"
     ],
     label: "Cults - Always Forever"
   }
