@@ -1252,6 +1252,12 @@ const tracks = [
   },
   {
     urls: [
+      "https://soundcloud.com/the-flash-baby/not-allowed-tv-girl-sped-up"
+    ],
+    label: "TV Girl - Not Allowed (sped up)"
+  },
+  {
+    urls: [
       "https://soundcloud.com/ninja-shotgun90/i-cant-handle-change-roar-sped"
     ],
     label: "roar - i cant handle change (sped up)"
