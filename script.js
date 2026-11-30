@@ -1243,12 +1243,9 @@ window.addEventListener("hashchange", () => {
 const tracks = [
   {
     urls: [
-      "https://soundcloud.com/suki_waterhouse/good-looking",
-      "https://soundcloud.com/alicia-garcia-reyes/suki-waterhouse-good-looking",
-      "https://soundcloud.com/subpop/suki-waterhouse-good-looking-stripped"
+      "https://soundcloud.com/lyfsuxx/midnight-love"
     ],
-    label: "Suki Waterhouse - Good Looking",
-    volume: 30
+    label: "lyfsuxx - Midnight Love"
   },
   {
     urls: [
