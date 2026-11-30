@@ -1245,7 +1245,7 @@ const tracks = [
     urls: [
       "https://soundcloud.com/lyfsuxx/midnight-love"
     ],
-    label: "lyfsuxx - Midnight Love"
+    label: "girl in red - Midnight Love"
   },
   {
     urls: [
