@@ -1265,6 +1265,12 @@ const tracks = [
     ],
     label: "Cults - Always Forever",
     volume: 25
+  },
+  {
+    urls: [
+      "https://soundcloud.com/alexg232/candy"
+    ],
+    label: "Alex G - Candy"
   }
 ];
 
