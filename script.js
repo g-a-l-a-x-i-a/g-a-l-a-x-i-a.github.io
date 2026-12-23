@@ -1271,6 +1271,12 @@ const tracks = [
       "https://soundcloud.com/alexg232/candy"
     ],
     label: "Alex G - Candy"
+  },
+  {
+    urls: [
+      "https://soundcloud.com/alexg232/forever"
+    ],
+    label: "Alex G - Forever"
   }
 ];
 
