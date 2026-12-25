@@ -1268,13 +1268,13 @@ const tracks = [
   },
   {
     urls: [
-      "https://soundcloud.com/alexg232/candy"
+      "https://soundcloud.com/mattymm/sandyalex-g-candy"
     ],
     label: "Alex G - Candy"
   },
   {
     urls: [
-      "https://soundcloud.com/alexg232/forever"
+      "https://soundcloud.com/bennett-ferguson/foreveralex"
     ],
     label: "Alex G - Forever"
   }
