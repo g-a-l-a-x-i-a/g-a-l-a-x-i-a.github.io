@@ -212,6 +212,11 @@ bindCopyButton(
   null,
   "Copy handle"
 );
+bindCopyButton(
+  document.getElementById("copyEmailContactBtn"),
+  null,
+  "Copy email"
+);
 
 function slugify(value) {
   return (
