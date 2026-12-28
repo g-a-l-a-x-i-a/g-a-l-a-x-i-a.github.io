@@ -686,6 +686,7 @@ button:focus-visible {
 .post-content ol + p,
 .post-content blockquote + p,
 .post-content pre + p,
+.post-content .post-figure + p,
 .post-content .post-table-wrap + p {
   margin-top: 1rem;
 }
@@ -722,6 +723,18 @@ button:focus-visible {
   margin: 1.75rem 0;
   border: 0;
   border-top: 2px solid var(--border);
+}
+
+.post-figure {
+  margin: 1.25rem 0;
+}
+
+.post-image {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  border-radius: 0.625rem;
+  border: 1px solid var(--divider);
 }
 
 .post-code {

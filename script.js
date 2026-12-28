@@ -314,6 +314,24 @@ function safeHref(rawUrl) {
   return "";
 }
 
+function safeImageSrc(rawUrl) {
+  const trimmed = String(rawUrl || "").trim();
+  if (!trimmed) return "";
+  if (/^\/(?!\/)/.test(trimmed)) return trimmed;
+  if (!trimmed.includes("..") && !/^[a-zA-Z][a-zA-Z0-9+.-]*:/.test(trimmed)) {
+    return trimmed;
+  }
+  try {
+    const parsed = new URL(trimmed);
+    if (parsed.protocol === "http:" || parsed.protocol === "https:") {
+      return parsed.href;
+    }
+  } catch (_) {
+    return "";
+  }
+  return "";
+}
+
 function appendPostMeta(container, post) {
   if (!container) return;
   container.replaceChildren();
@@ -585,6 +603,26 @@ function renderMarkdown(container, markdown) {
       flushQuote();
       container.appendChild(document.createElement("hr"));
       continue;
+    }
+
+    const imgMatch = line.match(/^\s*!\[([^\]]*)\]\(([^)\s]+)\)\s*$/);
+    if (imgMatch) {
+      const src = safeImageSrc(imgMatch[2]);
+      if (src) {
+        flushParagraph();
+        flushList();
+        flushQuote();
+        const figure = document.createElement("figure");
+        figure.className = "post-figure";
+        const img = document.createElement("img");
+        img.className = "post-image";
+        img.src = src;
+        img.alt = imgMatch[1];
+        img.loading = "lazy";
+        figure.appendChild(img);
+        container.appendChild(figure);
+        continue;
+      }
     }
 
     const flattenedRows = expandFlattenedTableLine(line);

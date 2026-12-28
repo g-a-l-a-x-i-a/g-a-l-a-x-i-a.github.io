@@ -1,5 +1,14 @@
 window.BLOG_POSTS = [
   {
+    slug: "arc",
+    title: "Arc: \"we don't want your yozora rat🤗\"",
+    date: "2026-12-28",
+    tags: ["fortnite", "anticheat", "native", "vm", "tpm"],
+    summary: "Cracking Arc's 0 import .vmf2/.vmfd layer, custom VM, 25 live hooks, and TPM PCR replay",
+    bodyFile: "posts/arc.md",
+    published: true
+  },
+  {
     slug: "corz",
     title: "Corz: all that Rust and qProtect just to reuse one XOR keystream",
     date: "2026-11-16",
