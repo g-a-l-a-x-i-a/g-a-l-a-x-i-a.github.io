@@ -1,7 +1,7 @@
 window.BLOG_POSTS = [
   {
     slug: "arc",
-    title: "Arc: \"we don't want your yozora rat🤗\"",
+    title: "Arc: \"we don't want ur yozora rat🤗\"",
     date: "2026-12-28",
     tags: ["fortnite", "anticheat", "native", "vm", "tpm"],
     summary: "Cracking Arc's 0 import .vmf2/.vmfd layer, custom VM, 25 live hooks, and TPM PCR replay",

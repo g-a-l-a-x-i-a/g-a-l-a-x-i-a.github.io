@@ -8,7 +8,7 @@ i brought yozora's rat to stellar like a proud parent showing off their new pet.
 
 "look! hes house trained!"
 
-stellar staff said they dont want him. ugh so unfriendly!
+stellar staff said they didn't want him. ugh so unfriendly!
 
 ![Stellar modlog ban reason](posts/stellar-modlog.png)
 
@@ -401,8 +401,6 @@ it emits 22-byte thunks (`mov r10, target; mov rax, &.arctr; jmp rax`), wrapping
 
 honestly, `Arc.exe` has way more going on than most private-server anticheats. 0 static imports, a `39`-function VM, `25` hooks, VEH, dual TPM checks with boot-log PCR replay, Windhawk/Authenticode verification, proxy killers, and a whole `181.87 MB` PE mapper in one binary.
 
-still pretty funny that a 1-line `+ 0x43 * i` cipher and a 6-line decoder undo all `271` hidden imports, and `CLoader`'s `.arctr` trampoline basically hands you a checklist of every API Arc watches..
-
-and i still want visitation rights for yozora's rat.
+still pretty funny that a 1-line `+ 0x43 * i` cipher and a 6-line decoder undo all `271` hidden imports, and `CLoader`'s `.arctr` trampoline basically hands you a checklist of every API Arc watches.
 
 hope you enjoyed the breakdown. go grab another monster :)
