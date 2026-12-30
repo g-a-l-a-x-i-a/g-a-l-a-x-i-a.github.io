@@ -22,7 +22,7 @@ i asked for supervised visits. **they terminated my parental rights.**
 
 since they wouldn't let me see the rat, i decided to spend some quality time with the next best thing: `Arc.exe`.
 
-Arc is the anticheat owned by [ploosh](https://ploosh.dev/), who also happens to be a co-owner of Stellar.
+Arc is the anticheat owned by [plooshi](https://ploosh.dev/), who also happens to be a co-owner of Stellar.
 
 anyway, here's what i found inside my new favourite substitute for a pet rat.
 
